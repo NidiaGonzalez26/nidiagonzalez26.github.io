@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nidiagonzalez26.twa",
+        "sha256_cert_fingerprints": ["FB:0C:1C:E8:16:0D:8F:13:36:EF:7B:D5:04:D8:97:56:11:FE:5C:49:6B:BE:77:36:C3:18:AF:B9:C6:54:BD:36"]
+      }
+    }]
